@@ -1,0 +1,103 @@
+{
+  "data": {
+    "id": "base_0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "1666.65",
+      "base_token_price_native_currency": "1.0",
+      "quote_token_price_usd": "1.00011189376045",
+      "quote_token_price_native_currency": "0.000597497394761511",
+      "base_token_price_quote_token": "1673.647464855",
+      "quote_token_price_base_token": "0.0005974973948",
+      "address": "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+      "name": "WETH / USDC 0.01%",
+      "pool_name": "WETH / USDC",
+      "pool_fee_percentage": "0.01",
+      "pool_created_at": "2023-09-16T17:31:47Z",
+      "fdv_usd": "507614090.372045",
+      "market_cap_usd": "516036286.504847",
+      "price_change_percentage": {
+        "m5": "0.029",
+        "m15": "-0.276",
+        "m30": "-0.574",
+        "h1": "-1.035",
+        "h6": "0.396",
+        "h24": "-2.3"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 62,
+          "sells": 57,
+          "buyers": 44,
+          "sellers": 44,
+          "unique_traders": 83
+        },
+        "m15": {
+          "buys": 371,
+          "sells": 224,
+          "buyers": 199,
+          "sellers": 135,
+          "unique_traders": 305
+        },
+        "m30": {
+          "buys": 756,
+          "sells": 412,
+          "buyers": 350,
+          "sellers": 221,
+          "unique_traders": 505
+        },
+        "h1": {
+          "buys": 1490,
+          "sells": 844,
+          "buyers": 566,
+          "sellers": 371,
+          "unique_traders": 794
+        },
+        "h6": {
+          "buys": 5802,
+          "sells": 6958,
+          "buyers": 1483,
+          "sellers": 1910,
+          "unique_traders": 2624
+        },
+        "h24": {
+          "buys": 28743,
+          "sells": 33902,
+          "buyers": 3917,
+          "sellers": 6010,
+          "unique_traders": 7961
+        }
+      },
+      "volume_usd": {
+        "m5": "13765.7066846307",
+        "m15": "82362.9458100807",
+        "m30": "142967.219495981",
+        "h1": "348365.774911958",
+        "h6": "1887957.74697865",
+        "h24": "8658939.3442671"
+      },
+      "reserve_in_usd": "586945.4638",
+      "locked_liquidity_percentage": null
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "base_0x4200000000000000000000000000000000000006",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "uniswap-v3-base",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

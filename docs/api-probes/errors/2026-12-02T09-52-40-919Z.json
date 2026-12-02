@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-12-02T09:52:40.917Z",
+  "probeName": "error-invalid-pool",
+  "endpoint": "/api/v3/onchain/networks/solana/pools/invalid_pool_address_000",
+  "method": "GET",
+  "requestUrl": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/pools/invalid_pool_address_000",
+  "status": 404,
+  "ok": false,
+  "latencyMs": 444,
+  "headers": {
+    "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept, Authorization",
+    "access-control-allow-methods": "POST, PUT, DELETE, GET, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "link, per-page, total",
+    "access-control-request-method": "*",
+    "cache-control": "max-age=30, public, must-revalidate, s-maxage=10",
+    "cf-cache-status": "EXPIRED",
+    "cf-ray": "a63970b40ef08e2e-CPT",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+    "content-type": "application/json; charset=utf-8",
+    "cross-origin-opener-policy": "same-origin",
+    "cross-origin-resource-policy": "cross-origin",
+    "date": "Wed, 02 Dec 2026 09:52:41 GMT",
+    "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "cloudflare",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding, Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-request-id": "a211719f-15b7-4873-8ec0-a065c7a0ec7b",
+    "x-runtime": "0.028683",
+    "x-xss-protection": "0"
+  },
+  "body": {
+    "status": {
+      "timestamp": "2026-12-02T09:52:41.775Z",
+      "error_code": 404,
+      "error_message": "Not found"
+    }
+  }
+}

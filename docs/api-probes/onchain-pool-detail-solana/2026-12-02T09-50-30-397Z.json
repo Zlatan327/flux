@@ -1,0 +1,143 @@
+{
+  "timestamp": "2026-12-02T09:50:30.388Z",
+  "probeName": "onchain-pool-detail",
+  "endpoint": "/api/v3/onchain/networks/solana/pools/5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm",
+  "method": "GET",
+  "requestUrl": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/pools/5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm",
+  "status": 200,
+  "ok": true,
+  "latencyMs": 915,
+  "headers": {
+    "accept-ranges": "bytes",
+    "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept, Authorization",
+    "access-control-allow-methods": "POST, PUT, DELETE, GET, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "link, per-page, total",
+    "access-control-request-method": "*",
+    "cache-control": "max-age=30, public, must-revalidate, s-maxage=10",
+    "cf-cache-status": "MISS",
+    "cf-ray": "a6396d837b81b1a0-DUR",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-length": "713",
+    "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+    "content-type": "application/json; charset=utf-8",
+    "cross-origin-opener-policy": "same-origin",
+    "cross-origin-resource-policy": "cross-origin",
+    "date": "Wed, 02 Dec 2026 09:50:31 GMT",
+    "etag": "W/\"ab04beb5046a73d5f2209da15a0faee2\"",
+    "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "cloudflare",
+    "vary": "Accept-Encoding, Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-request-id": "b83fa982-7b6a-4b1a-8a7a-3d824d13d7fd",
+    "x-runtime": "0.079428",
+    "x-xss-protection": "0"
+  },
+  "body": {
+    "data": {
+      "id": "solana_5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "0.00000185890277905385697231073502211038385466861230863617987914205256",
+        "base_token_price_native_currency": "0.0000000260282016817496",
+        "quote_token_price_usd": "72.525840682801133953544961865238205683084485354",
+        "quote_token_price_native_currency": "1.0",
+        "base_token_price_quote_token": "0.00000002602820168",
+        "quote_token_price_base_token": "38419865.1995684",
+        "address": "5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm",
+        "name": "SICLA / SOL",
+        "pool_name": "SICLA / SOL",
+        "pool_fee_percentage": null,
+        "pool_created_at": "2026-12-01T03:42:02Z",
+        "fdv_usd": "1853.9982980803",
+        "market_cap_usd": null,
+        "price_change_percentage": {
+          "m5": "0",
+          "m15": "0",
+          "m30": "0",
+          "h1": "0",
+          "h6": "11.755",
+          "h24": "-99.824"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "m15": {
+            "buys": 0,
+            "sells": 1,
+            "buyers": 0,
+            "sellers": 1,
+            "unique_traders": 1
+          },
+          "m30": {
+            "buys": 0,
+            "sells": 1,
+            "buyers": 0,
+            "sellers": 1,
+            "unique_traders": 1
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 1,
+            "buyers": 0,
+            "sellers": 1,
+            "unique_traders": 1
+          },
+          "h6": {
+            "buys": 10,
+            "sells": 12,
+            "buyers": 8,
+            "sellers": 12,
+            "unique_traders": 17
+          },
+          "h24": {
+            "buys": 159249,
+            "sells": 112066,
+            "buyers": 11400,
+            "sellers": 12618,
+            "unique_traders": 12720
+          }
+        },
+        "volume_usd": {
+          "m5": "0.0",
+          "m15": "8.4365619626",
+          "m30": "8.4365619626",
+          "h1": "8.4365619626",
+          "h6": "199.7888952983",
+          "h24": "2283209.42139776"
+        },
+        "reserve_in_usd": "2144.9317",
+        "locked_liquidity_percentage": "100.0"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "solana_9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "pumpswap",
+            "type": "dex"
+          }
+        }
+      }
+    }
+  }
+}

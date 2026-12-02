@@ -1,0 +1,220 @@
+{
+  "timestamp": "2026-12-02T09:54:12.246Z",
+  "probeName": "onchain-networks",
+  "endpoint": "/api/v3/onchain/networks",
+  "method": "GET",
+  "requestUrl": "https://pro-api.coingecko.com/api/v3/onchain/networks?page=3",
+  "status": 200,
+  "ok": true,
+  "latencyMs": 1082,
+  "headers": {
+    "accept-ranges": "bytes",
+    "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept, Authorization",
+    "access-control-allow-methods": "POST, PUT, DELETE, GET, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "link, per-page, total",
+    "access-control-request-method": "*",
+    "cache-control": "max-age=30, public, must-revalidate, s-maxage=60",
+    "cf-cache-status": "MISS",
+    "cf-ray": "a63972ee58490db4-CPT",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-length": "476",
+    "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+    "content-security-policy-report-only": "script-src https://accounts.google.com/gsi/client; frame-src https://accounts.google.com/gsi/; connect-src https://accounts.google.com/gsi/;",
+    "content-type": "application/json; charset=utf-8",
+    "cross-origin-opener-policy": "same-origin",
+    "cross-origin-resource-policy": "cross-origin",
+    "date": "Wed, 02 Dec 2026 09:54:13 GMT",
+    "etag": "W/\"913399dd3bf633b5cadf3234d9bcfbd3\"",
+    "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=15724800; includeSubdomains",
+    "vary": "Accept-Encoding, Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-request-id": "8aa2d39b-574f-406f-b9fa-4b4da1cda4b6",
+    "x-runtime": "0.054285",
+    "x-xss-protection": "0"
+  },
+  "body": {
+    "data": [
+      {
+        "id": "gensyn",
+        "type": "network",
+        "attributes": {
+          "name": "Gensyn",
+          "coingecko_asset_platform_id": "gensyn"
+        }
+      },
+      {
+        "id": "bot-chain",
+        "type": "network",
+        "attributes": {
+          "name": "BOT Chain",
+          "coingecko_asset_platform_id": "bot-chain"
+        }
+      },
+      {
+        "id": "fluent",
+        "type": "network",
+        "attributes": {
+          "name": "Fluent",
+          "coingecko_asset_platform_id": "fluent"
+        }
+      },
+      {
+        "id": "fonchain",
+        "type": "network",
+        "attributes": {
+          "name": "FONChain",
+          "coingecko_asset_platform_id": "fonchain"
+        }
+      },
+      {
+        "id": "igra",
+        "type": "network",
+        "attributes": {
+          "name": "Igra",
+          "coingecko_asset_platform_id": "igra"
+        }
+      },
+      {
+        "id": "anubis",
+        "type": "network",
+        "attributes": {
+          "name": "Anubis",
+          "coingecko_asset_platform_id": "anubis"
+        }
+      },
+      {
+        "id": "dungeon-chain",
+        "type": "network",
+        "attributes": {
+          "name": "Dungeon Chain",
+          "coingecko_asset_platform_id": "dungeon-chain"
+        }
+      },
+      {
+        "id": "klever",
+        "type": "network",
+        "attributes": {
+          "name": "Klever",
+          "coingecko_asset_platform_id": null
+        }
+      },
+      {
+        "id": "robinhood",
+        "type": "network",
+        "attributes": {
+          "name": "Robinhood",
+          "coingecko_asset_platform_id": "robinhood"
+        }
+      },
+      {
+        "id": "keeta",
+        "type": "network",
+        "attributes": {
+          "name": "Keeta",
+          "coingecko_asset_platform_id": null
+        }
+      },
+      {
+        "id": "doma",
+        "type": "network",
+        "attributes": {
+          "name": "Doma",
+          "coingecko_asset_platform_id": "doma"
+        }
+      },
+      {
+        "id": "zeniq",
+        "type": "network",
+        "attributes": {
+          "name": "Zeniq",
+          "coingecko_asset_platform_id": null
+        }
+      },
+      {
+        "id": "stable",
+        "type": "network",
+        "attributes": {
+          "name": "Stable",
+          "coingecko_asset_platform_id": "stable"
+        }
+      },
+      {
+        "id": "pharos",
+        "type": "network",
+        "attributes": {
+          "name": "Pharos",
+          "coingecko_asset_platform_id": "pharos"
+        }
+      },
+      {
+        "id": "axiome",
+        "type": "network",
+        "attributes": {
+          "name": "Axiome",
+          "coingecko_asset_platform_id": "axiome-chain"
+        }
+      },
+      {
+        "id": "arc",
+        "type": "network",
+        "attributes": {
+          "name": "Arc",
+          "coingecko_asset_platform_id": "arc"
+        }
+      },
+      {
+        "id": "xphere",
+        "type": "network",
+        "attributes": {
+          "name": "Xphere",
+          "coingecko_asset_platform_id": null
+        }
+      },
+      {
+        "id": "x1-network",
+        "type": "network",
+        "attributes": {
+          "name": "X1 Network",
+          "coingecko_asset_platform_id": null
+        }
+      },
+      {
+        "id": "rise",
+        "type": "network",
+        "attributes": {
+          "name": "Rise",
+          "coingecko_asset_platform_id": null
+        }
+      },
+      {
+        "id": "aleo",
+        "type": "network",
+        "attributes": {
+          "name": "Aleo",
+          "coingecko_asset_platform_id": "aleo"
+        }
+      },
+      {
+        "id": "elysium",
+        "type": "network",
+        "attributes": {
+          "name": "Elysium",
+          "coingecko_asset_platform_id": "elysium-kinetiq"
+        }
+      }
+    ],
+    "links": {
+      "first": "https://pro-api.coingecko.com/api/v3/onchain/networks?page=1",
+      "prev": "https://pro-api.coingecko.com/api/v3/onchain/networks?page=2",
+      "next": null,
+      "last": "https://pro-api.coingecko.com/api/v3/onchain/networks?page=3"
+    }
+  }
+}

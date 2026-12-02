@@ -1,0 +1,34 @@
+{
+  "data": [
+    {
+      "id": "eth",
+      "type": "network",
+      "attributes": {
+        "name": "Ethereum",
+        "coingecko_asset_platform_id": "ethereum"
+      }
+    },
+    {
+      "id": "solana",
+      "type": "network",
+      "attributes": {
+        "name": "Solana",
+        "coingecko_asset_platform_id": "solana"
+      }
+    },
+    {
+      "id": "base",
+      "type": "network",
+      "attributes": {
+        "name": "Base",
+        "coingecko_asset_platform_id": "base"
+      }
+    }
+  ],
+  "links": {
+    "first": "https://pro-api.coingecko.com/api/v3/onchain/networks?page=1",
+    "prev": null,
+    "next": "https://pro-api.coingecko.com/api/v3/onchain/networks?page=2",
+    "last": "https://pro-api.coingecko.com/api/v3/onchain/networks?page=3"
+  }
+}

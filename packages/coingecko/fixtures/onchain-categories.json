@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "id": "kamala-harris",
+      "type": "category",
+      "attributes": {
+        "name": "Kamala Harris",
+        "description": "Tokens related to Kamala Harris",
+        "volume_change_percentage": {
+          "h1": "-100",
+          "h6": "31090.59",
+          "h12": "1416.88",
+          "h24": "732.19"
+        },
+        "reserve_in_usd": "97705.32",
+        "fdv_usd": "386417.42",
+        "h24_volume_usd": "985.09",
+        "h24_tx_count": 10
+      }
+    },
+    {
+      "id": "ghibli-themed",
+      "type": "category",
+      "attributes": {
+        "name": "Ghibli Themed",
+        "description": "Tokens has Studio Ghibli themed style artwork. Recent AI advancement has made the iconic Studio Ghibli animation style available through AI image generation, which led to a viral trend on social media.",
+        "volume_change_percentage": {
+          "h1": "-98.63",
+          "h6": "24044.73",
+          "h12": "8927.17",
+          "h24": "1539.12"
+        },
+        "reserve_in_usd": "91661.50",
+        "fdv_usd": "553630891.79",
+        "h24_volume_usd": "8870.10",
+        "h24_tx_count": 128
+      }
+    }
+  ]
+}

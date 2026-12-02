@@ -169,6 +169,9 @@ importers:
       '@biomejs/biome':
         specifier: ^2.6.9
         version: 2.6.9
+      '@flux/core':
+        specifier: workspace:*
+        version: link:packages/core
       '@types/node':
         specifier: ^24.19.4
         version: 24.19.4

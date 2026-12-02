@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { COINGECKO_BASE_URLS, parseEnv, validateServerStartupEnv } from "./env.js";
+import {
+  COINGECKO_BASE_URLS,
+  parseCoinGeckoEnv,
+  parseEnv,
+  validateServerStartupEnv,
+} from "./env.js";
 import { ConfigError } from "./errors.js";
 
 const VALID_BASE_ENV = {
@@ -134,5 +139,22 @@ describe("parseEnv", () => {
     expect(() => validateServerStartupEnv({ NEXT_PHASE: "phase-production-server" })).toThrow(
       ConfigError,
     );
+  });
+});
+
+describe("parseCoinGeckoEnv", () => {
+  it("parses only COINGECKO_API_KEY and COINGECKO_PLAN without requiring DB vars", () => {
+    const cg = parseCoinGeckoEnv({
+      COINGECKO_API_KEY: "cg_probe_key",
+      COINGECKO_PLAN: "pro",
+    });
+
+    expect(cg.COINGECKO_API_KEY).toBe("cg_probe_key");
+    expect(cg.COINGECKO_PLAN).toBe("pro");
+    expect(cg.COINGECKO_BASE_URL).toBe("https://pro-api.coingecko.com");
+  });
+
+  it("throws ConfigError when CoinGecko env vars are missing", () => {
+    expect(() => parseCoinGeckoEnv({})).toThrow(ConfigError);
   });
 });

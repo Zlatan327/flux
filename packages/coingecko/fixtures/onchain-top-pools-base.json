@@ -1,0 +1,298 @@
+{
+  "data": [
+    {
+      "id": "base_0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "1666.17",
+        "base_token_price_native_currency": "1.0",
+        "quote_token_price_usd": "0.999109117973412",
+        "quote_token_price_native_currency": "0.000600990719263436",
+        "base_token_price_quote_token": "1663.919205317",
+        "quote_token_price_base_token": "0.0006009907193",
+        "address": "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+        "name": "WETH / USDC 0.01%",
+        "pool_created_at": "2023-09-16T17:31:47Z",
+        "fdv_usd": "507467896.052074",
+        "market_cap_usd": "515887666.568135",
+        "price_change_percentage": {
+          "m5": "0.001",
+          "m15": "-0.305",
+          "m30": "-0.603",
+          "h1": "-1.063",
+          "h6": "0.367",
+          "h24": "-2.328"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 28,
+            "sells": 20,
+            "buyers": 18,
+            "sellers": 18,
+            "unique_traders": 35
+          },
+          "m15": {
+            "buys": 337,
+            "sells": 187,
+            "buyers": 178,
+            "sellers": 113,
+            "unique_traders": 269
+          },
+          "m30": {
+            "buys": 722,
+            "sells": 375,
+            "buyers": 334,
+            "sellers": 199,
+            "unique_traders": 476
+          },
+          "h1": {
+            "buys": 1456,
+            "sells": 807,
+            "buyers": 553,
+            "sellers": 353,
+            "unique_traders": 769
+          },
+          "h6": {
+            "buys": 5768,
+            "sells": 6921,
+            "buyers": 1474,
+            "sellers": 1900,
+            "unique_traders": 2612
+          },
+          "h24": {
+            "buys": 28709,
+            "sells": 33865,
+            "buyers": 3914,
+            "sellers": 6002,
+            "unique_traders": 7950
+          }
+        },
+        "volume_usd": {
+          "m5": "5704.2309916348",
+          "m15": "74301.4701170848",
+          "m30": "134905.743802985",
+          "h1": "340304.299218963",
+          "h6": "1879896.27128565",
+          "h24": "8650877.8685741"
+        },
+        "reserve_in_usd": "587994.7253"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "base_0x4200000000000000000000000000000000000006",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "uniswap-v3-base",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "base_0x72ab388e2e2f6facef59e3c3fa2c4e29011c2d38",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "1666.17",
+        "base_token_price_native_currency": "1.0",
+        "quote_token_price_usd": "0.999134460978648",
+        "quote_token_price_native_currency": "0.000600990719263436",
+        "base_token_price_quote_token": "1663.919205317",
+        "quote_token_price_base_token": "0.0006009907193",
+        "address": "0x72ab388e2e2f6facef59e3c3fa2c4e29011c2d38",
+        "name": "WETH / USDC 0.01%",
+        "pool_created_at": "2023-10-18T05:54:25Z",
+        "fdv_usd": "507467896.052074",
+        "market_cap_usd": "515887666.568135",
+        "price_change_percentage": {
+          "m5": "0.001",
+          "m15": "-0.305",
+          "m30": "-0.603",
+          "h1": "-1.057",
+          "h6": "0.367",
+          "h24": "-2.328"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 29,
+            "sells": 13,
+            "buyers": 19,
+            "sellers": 13,
+            "unique_traders": 30
+          },
+          "m15": {
+            "buys": 361,
+            "sells": 136,
+            "buyers": 211,
+            "sellers": 90,
+            "unique_traders": 290
+          },
+          "m30": {
+            "buys": 736,
+            "sells": 327,
+            "buyers": 366,
+            "sellers": 175,
+            "unique_traders": 489
+          },
+          "h1": {
+            "buys": 1507,
+            "sells": 754,
+            "buyers": 607,
+            "sellers": 304,
+            "unique_traders": 775
+          },
+          "h6": {
+            "buys": 5690,
+            "sells": 6315,
+            "buyers": 1302,
+            "sellers": 1645,
+            "unique_traders": 2140
+          },
+          "h24": {
+            "buys": 29591,
+            "sells": 29830,
+            "buyers": 3025,
+            "sellers": 3686,
+            "unique_traders": 4808
+          }
+        },
+        "volume_usd": {
+          "m5": "14602.7213151682",
+          "m15": "156821.268876371",
+          "m30": "284119.027549651",
+          "h1": "661334.829068405",
+          "h6": "3780701.87965301",
+          "h24": "19496962.7082416"
+        },
+        "reserve_in_usd": "3012307.0649"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "base_0x4200000000000000000000000000000000000006",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "pancakeswap-v3-base",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "base_0x2acfe5952ea0e78c73ea7ca5d709c3c1c13ab661",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "0.237648144286988",
+        "base_token_price_native_currency": "0.000142927521322781735869139620723666438066906",
+        "quote_token_price_usd": "1.00135270671516",
+        "quote_token_price_native_currency": "0.000600990719263436",
+        "base_token_price_quote_token": "0.2378198477",
+        "quote_token_price_base_token": "4.2048635119",
+        "address": "0x2acfe5952ea0e78c73ea7ca5d709c3c1c13ab661",
+        "name": "KNTQ / USDC 0.085%",
+        "pool_created_at": "2026-11-05T06:33:59Z",
+        "fdv_usd": "520369.737212628",
+        "market_cap_usd": "89466342.1268503",
+        "price_change_percentage": {
+          "m5": "-0.86",
+          "m15": "-0.248",
+          "m30": "-1.005",
+          "h1": "-0.628",
+          "h6": "-5.398",
+          "h24": "-17.642"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 37,
+            "sells": 59,
+            "buyers": 29,
+            "sellers": 35,
+            "unique_traders": 48
+          },
+          "m15": {
+            "buys": 240,
+            "sells": 282,
+            "buyers": 79,
+            "sellers": 92,
+            "unique_traders": 114
+          },
+          "m30": {
+            "buys": 547,
+            "sells": 603,
+            "buyers": 122,
+            "sellers": 121,
+            "unique_traders": 143
+          },
+          "h1": {
+            "buys": 1047,
+            "sells": 1146,
+            "buyers": 144,
+            "sellers": 159,
+            "unique_traders": 184
+          },
+          "h6": {
+            "buys": 6378,
+            "sells": 6835,
+            "buyers": 311,
+            "sellers": 310,
+            "unique_traders": 374
+          },
+          "h24": {
+            "buys": 24326,
+            "sells": 25554,
+            "buyers": 462,
+            "sellers": 477,
+            "unique_traders": 601
+          }
+        },
+        "volume_usd": {
+          "m5": "13891.7687056703",
+          "m15": "88101.5180765328",
+          "m30": "198035.273268587",
+          "h1": "373477.72252823",
+          "h6": "2177058.96763634",
+          "h24": "9237130.92007244"
+        },
+        "reserve_in_usd": "594431.3067"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "base_0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "aero-slipstream-base",
+            "type": "dex"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -165,7 +165,43 @@ const rawEnvSchema = z
 
 export type EnvConfig = z.infer<typeof rawEnvSchema>;
 
+const coinGeckoOnlySchema = z
+  .object({
+    COINGECKO_API_KEY: z
+      .string({
+        error: () => "COINGECKO_API_KEY is required",
+      })
+      .trim()
+      .min(1, "COINGECKO_API_KEY is required"),
+    COINGECKO_PLAN: z.preprocess(
+      emptyToUndefined,
+      z.enum(["demo", "pro"], {
+        error: () => 'COINGECKO_PLAN must be "demo" or "pro"',
+      }),
+    ),
+  })
+  .transform((data) => ({
+    ...data,
+    COINGECKO_BASE_URL: COINGECKO_BASE_URLS[data.COINGECKO_PLAN],
+  }));
+
+export type CoinGeckoEnvConfig = z.infer<typeof coinGeckoOnlySchema>;
+
 export type RawEnvInput = Record<string, string | undefined>;
+
+export function parseCoinGeckoEnv(rawEnv: RawEnvInput = process.env): CoinGeckoEnvConfig {
+  const result = coinGeckoOnlySchema.safeParse(rawEnv);
+  if (result.success) {
+    return result.data;
+  }
+
+  const issues: ConfigIssue[] = result.error.issues.map((issue) => ({
+    path: issue.path.length > 0 ? issue.path.join(".") : "<env>",
+    message: issue.message,
+  }));
+
+  throw new ConfigError(issues);
+}
 
 export function parseEnv(rawEnv: RawEnvInput = process.env): EnvConfig {
   const result = rawEnvSchema.safeParse(rawEnv);

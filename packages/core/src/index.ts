@@ -16,11 +16,13 @@ export function createHealthPayload(version: string, commit: string): HealthPayl
 
 export {
   COINGECKO_BASE_URLS,
+  type CoinGeckoEnvConfig,
   type CoinGeckoPlan,
   type EnvConfig,
   type IngestInterval,
   LOG_LEVELS,
   type LogLevel,
+  parseCoinGeckoEnv,
   parseEnv,
   type RawEnvInput,
   validateServerStartupEnv,

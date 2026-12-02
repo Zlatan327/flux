@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-02T09:52:39.941Z",
+  "probeName": "error-wrong-host-demo-onchain",
+  "endpoint": "/api/v3/onchain/networks/solana/pools",
+  "method": "GET",
+  "requestUrl": "https://api.coingecko.com/api/v3/onchain/networks/solana/pools",
+  "status": 400,
+  "ok": false,
+  "latencyMs": 432,
+  "headers": {
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "no-cache",
+    "cf-cache-status": "EXPIRED",
+    "cf-ray": "a63970adbb84042a-DUR",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+    "content-type": "application/json; charset=utf-8",
+    "cross-origin-opener-policy": "same-origin",
+    "cross-origin-resource-policy": "cross-origin",
+    "date": "Wed, 02 Dec 2026 09:52:40 GMT",
+    "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "cloudflare",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding, Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-request-id": "18322507-07a4-4a1d-8ece-2853e30b0e19",
+    "x-runtime": "0.006351",
+    "x-xss-protection": "0"
+  },
+  "body": {
+    "timestamp": "2026-12-02T09:52:40.751+00:00",
+    "error_code": 10010,
+    "status": {
+      "error_message": "If you are using Pro API key, please change your root URL from api.coingecko.com to pro-api.coingecko.com  Please refer here for more details: https://docs.coingecko.com/reference/authentication"
+    }
+  }
+}

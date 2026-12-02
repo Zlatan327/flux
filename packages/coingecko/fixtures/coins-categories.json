@@ -1,0 +1,189 @@
+[
+  {
+    "id": "smart-contract-platform",
+    "name": "Smart Contract Platform",
+    "market_cap": 1728745933325.0503,
+    "market_cap_change_24h": -1.8412315437238318,
+    "content": "Smart contract platforms are usually blockchains that host smart contracts or decentralized applications. Users can interact with different smart contracts on these platforms to perform various actions such as lending and borrowing funds, staking their assets or minting NFTs. Smart contracts are programs that are stored on the blockchain and are automatically executed when certain conditions are met.",
+    "top_3_coins_id": ["bitcoin", "ethereum", "binancecoin"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/1/small/bitcoin.png",
+      "https://coin-images.coingecko.com/coins/images/279/small/ethereum.png",
+      "https://coin-images.coingecko.com/coins/images/825/small/bnb-icon2_2x.png"
+    ],
+    "volume_24h": 47570860590.41578,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "decentralized-perpetuals",
+    "name": "Perpetuals",
+    "market_cap": 20480286338.979755,
+    "market_cap_change_24h": -3.629089291124475,
+    "content": "Perpetuals offer traders the ability to take leveraged positions on the price of an asset without owning the underlying asset. ",
+    "top_3_coins_id": ["hyperliquid", "aster-2", "jupiter-exchange-solana"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/50882/small/hyperliquid.jpg",
+      "https://coin-images.coingecko.com/coins/images/69040/small/_ASTER.png",
+      "https://coin-images.coingecko.com/coins/images/34188/small/jup.png"
+    ],
+    "volume_24h": 1268290543.4449306,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "depin",
+    "name": "DePIN",
+    "market_cap": 7326200409.219477,
+    "market_cap_change_24h": -1.3413753167985414,
+    "content": "DePIN refers to Decentralized Physical Infrastructure Networks which utilize blockchain and tokenized incentives to build real-world infrastructure across areas like wireless networks, storage, geolocation, transportation and energy.",
+    "top_3_coins_id": ["bittensor", "render-token", "beldex"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/28452/small/ARUsPeNQ_400x400.jpeg",
+      "https://coin-images.coingecko.com/coins/images/11636/small/rndr.png",
+      "https://coin-images.coingecko.com/coins/images/5111/small/Beldex.png"
+    ],
+    "volume_24h": 360440139.404543,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "ai-agents",
+    "name": "AI Agents",
+    "market_cap": 2768829887.256353,
+    "market_cap_change_24h": -2.37813966872646,
+    "content": "An AI agent is a smart computer program that can act on its own to achieve goals.",
+    "top_3_coins_id": ["venice-token", "fetch-ai", "kite-2"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/54023/small/VVV_Token_Transparent.png",
+      "https://coin-images.coingecko.com/coins/images/5681/small/ASI.png",
+      "https://coin-images.coingecko.com/coins/images/70426/small/KITE-ICON.png"
+    ],
+    "volume_24h": 224095448.70826125,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "solana-meme-coins",
+    "name": "Solana Meme",
+    "market_cap": 1915156218.0982091,
+    "market_cap_change_24h": 0.31732607825908254,
+    "content": "Meme coins native to the Solana network.",
+    "top_3_coins_id": ["pudgy-penguins", "official-trump", "bonk"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/52622/small/PUDGY_PENGUINS_PENGU_PFP.png",
+      "https://coin-images.coingecko.com/coins/images/53746/small/trump.png",
+      "https://coin-images.coingecko.com/coins/images/28600/small/bonk.jpg"
+    ],
+    "volume_24h": 676645439.1403375,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "pump-fun",
+    "name": "Pump.fun Ecosystem",
+    "market_cap": 793882563.3244925,
+    "market_cap_change_24h": -0.3639595827700386,
+    "content": "Pump.fun Ecosystem consists of tokens launched via pump.fun.",
+    "top_3_coins_id": ["fartcoin", "comedian", "jelly-my-jelly"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/50891/small/fart.jpg",
+      "https://coin-images.coingecko.com/coins/images/51100/small/ban.jpg",
+      "https://coin-images.coingecko.com/coins/images/54087/small/jellyjelly-logo.webp"
+    ],
+    "volume_24h": 95432586.65314442,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "solana-ecosystem",
+    "name": "Solana Ecosystem",
+    "market_cap": null,
+    "market_cap_change_24h": null,
+    "content": "Solana is a general purpose blockchain similar to Ethereum. The underlying architecture is different, such that developers have to write applications using Rust instead of Solidity or Vyper. However, this may soon change with the introduction of the Neon EVM solution on Solana. End user applications as of now include decentralized finance (DeFi), non-fungible tokens (NFT), marketplaces, games, and more. One of its biggest features is its scalability in which Solana is able to process over 700,000 transactions per second. Its high throughput capability appeals to high frequency traders, which is spearheaded by FTX and Alameda Research. The first use case for DeFi applications on Solana is Serum, built by the team behind FTX.",
+    "top_3_coins_id": [],
+    "top_3_coins": [],
+    "volume_24h": null,
+    "updated_at": null
+  },
+  {
+    "id": "token-2022",
+    "name": "Solana Token-2022",
+    "market_cap": 36372755.63154398,
+    "market_cap_change_24h": -8.098897141033923,
+    "content": "Solana Token-2022 is a new token standard on Solana that provides additional fungible and non-fungible token functionality.",
+    "top_3_coins_id": ["tina", "catwifhat-2", "anthropic-prestocks-2"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/102180305/small/tina_logo_cgk.png",
+      "https://coin-images.coingecko.com/coins/images/35267/small/download_(3).png",
+      "https://coin-images.coingecko.com/coins/images/69479/small/anthropic.png"
+    ],
+    "volume_24h": 545163.3005638903,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "real-world-assets-rwa",
+    "name": "Real World Assets (RWA)",
+    "market_cap": 70290354481.76476,
+    "market_cap_change_24h": 68.56429324227686,
+    "content": "Real World Assets (RWAs) refer to tangible or physical assets that have value in the real world. The tokenization of RWAs involves representing these assets digitally on a blockchain, allowing for fractional ownership, increased liquidity, and more efficient management and trading of these assets.",
+    "top_3_coins_id": ["figure-heloc", "chainlink", "stellar"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/68480/small/figure.png",
+      "https://coin-images.coingecko.com/coins/images/877/small/Chainlink_Logo_500.png",
+      "https://coin-images.coingecko.com/coins/images/100/small/fmpFRHHQ_400x400.jpg"
+    ],
+    "volume_24h": 2352040513.040025,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "liquid-staking-tokens",
+    "name": "Liquid Staking Tokens",
+    "market_cap": 41452724.62801356,
+    "market_cap_change_24h": 3.7669602139367804,
+    "content": "Liquid staking token is a tokenized representation of staked tokens that can be traded or used in various DeFi applications.",
+    "top_3_coins_id": ["staked-ether", "wrapped-steth", "wrapped-beacon-eth"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/13442/small/steth_logo.png",
+      "https://coin-images.coingecko.com/coins/images/18834/small/wstETH.png",
+      "https://coin-images.coingecko.com/coins/images/30061/small/wbeth-icon.png"
+    ],
+    "volume_24h": 137038031.4334901,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "restaking",
+    "name": "Restaking",
+    "market_cap": 931367664.4210236,
+    "market_cap_change_24h": 1.6656654998827292,
+    "content": "Restaking allows users who have staked their tokens to participate in extending the underlying security of the base network to other protocols and networks.",
+    "top_3_coins_id": ["wrapped-eeth", "kelp-dao-restaked-eth", "ether-fi"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/33033/small/weETH.png",
+      "https://coin-images.coingecko.com/coins/images/33800/small/Icon___Dark.png",
+      "https://coin-images.coingecko.com/coins/images/35958/small/etherfi.jpeg"
+    ],
+    "volume_24h": 109783258.91098551,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "prediction-markets",
+    "name": "Prediction Markets",
+    "market_cap": 1594271102.2288003,
+    "market_cap_change_24h": -8.216359826507816,
+    "content": "A crypto prediction market is a marketplace where people can bet on the outcome of future events using crypto.",
+    "top_3_coins_id": ["rain", "overtime", "dexsport"],
+    "top_3_coins": [
+      "https://coin-images.coingecko.com/coins/images/69134/small/Rain_logo_1_.png",
+      "https://coin-images.coingecko.com/coins/images/54973/small/over.png",
+      "https://coin-images.coingecko.com/coins/images/20583/small/desu.png"
+    ],
+    "volume_24h": 14595225.427082961,
+    "updated_at": "2026-12-02T09:41:50.000Z"
+  },
+  {
+    "id": "aleo-ecosystem",
+    "name": "Aleo Ecosystem",
+    "market_cap": null,
+    "market_cap_change_24h": null,
+    "content": "",
+    "top_3_coins_id": [],
+    "top_3_coins": [],
+    "volume_24h": null,
+    "updated_at": null
+  }
+]

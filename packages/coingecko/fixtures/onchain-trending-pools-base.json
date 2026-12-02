@@ -1,0 +1,298 @@
+{
+  "data": [
+    {
+      "id": "base_0x880db7dda4407d99508574e680d067d1164b3cfe",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "135.336134006104",
+        "base_token_price_native_currency": "0.081206051136670286",
+        "quote_token_price_usd": "1.00135270671516",
+        "quote_token_price_native_currency": "0.000600990719263436",
+        "base_token_price_quote_token": "135.1203080743",
+        "quote_token_price_base_token": "0.007400812019",
+        "address": "0x880db7dda4407d99508574e680d067d1164b3cfe",
+        "name": "SPCXc / USDC 0.034%",
+        "pool_created_at": "2026-10-22T02:50:35Z",
+        "fdv_usd": "4153041.36045104",
+        "market_cap_usd": "4155475.15041503",
+        "price_change_percentage": {
+          "m5": "-0.008",
+          "m15": "0.562",
+          "m30": "-0.674",
+          "h1": "0.587",
+          "h6": "-0.55",
+          "h24": "-1.943"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 1,
+            "sells": 5,
+            "buyers": 1,
+            "sellers": 5,
+            "unique_traders": 6
+          },
+          "m15": {
+            "buys": 28,
+            "sells": 57,
+            "buyers": 28,
+            "sellers": 46,
+            "unique_traders": 68
+          },
+          "m30": {
+            "buys": 61,
+            "sells": 181,
+            "buyers": 45,
+            "sellers": 107,
+            "unique_traders": 136
+          },
+          "h1": {
+            "buys": 289,
+            "sells": 327,
+            "buyers": 144,
+            "sellers": 169,
+            "unique_traders": 233
+          },
+          "h6": {
+            "buys": 1480,
+            "sells": 1503,
+            "buyers": 331,
+            "sellers": 330,
+            "unique_traders": 437
+          },
+          "h24": {
+            "buys": 6895,
+            "sells": 7460,
+            "buyers": 676,
+            "sellers": 715,
+            "unique_traders": 901
+          }
+        },
+        "volume_usd": {
+          "m5": "3637.3973265616",
+          "m15": "69160.4399582048",
+          "m30": "160887.889532906",
+          "h1": "522171.731651247",
+          "h6": "3297190.84680816",
+          "h24": "10472476.8179912"
+        },
+        "reserve_in_usd": "1093392.2387"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "base_0xb2000000000000000000007b9fcbd005511acbd5",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "aero-slipstream-base",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "base_0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "153.049994657083",
+        "base_token_price_native_currency": "0.091819519501723288",
+        "quote_token_price_usd": "1.00135270671516",
+        "quote_token_price_native_currency": "0.000600990719263436",
+        "base_token_price_quote_token": "152.7802619219",
+        "quote_token_price_base_token": "0.006545348119",
+        "address": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+        "name": "NVDAc / USDC 0.404%",
+        "pool_created_at": "2026-10-22T02:50:49Z",
+        "fdv_usd": "10915444.5577473",
+        "market_cap_usd": "10915459.079802",
+        "price_change_percentage": {
+          "m5": "-0.056",
+          "m15": "0.495",
+          "m30": "-0.836",
+          "h1": "-0.07",
+          "h6": "-0.839",
+          "h24": "-0.512"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 2,
+            "sells": 29,
+            "buyers": 2,
+            "sellers": 21,
+            "unique_traders": 22
+          },
+          "m15": {
+            "buys": 37,
+            "sells": 98,
+            "buyers": 29,
+            "sellers": 64,
+            "unique_traders": 83
+          },
+          "m30": {
+            "buys": 97,
+            "sells": 234,
+            "buyers": 71,
+            "sellers": 112,
+            "unique_traders": 149
+          },
+          "h1": {
+            "buys": 316,
+            "sells": 433,
+            "buyers": 171,
+            "sellers": 185,
+            "unique_traders": 273
+          },
+          "h6": {
+            "buys": 2437,
+            "sells": 2495,
+            "buyers": 412,
+            "sellers": 372,
+            "unique_traders": 512
+          },
+          "h24": {
+            "buys": 10715,
+            "sells": 10628,
+            "buyers": 808,
+            "sellers": 759,
+            "unique_traders": 1025
+          }
+        },
+        "volume_usd": {
+          "m5": "17693.3474427673",
+          "m15": "133248.050962457",
+          "m30": "463159.462912579",
+          "h1": "1138410.79643553",
+          "h6": "8928042.24904789",
+          "h24": "35090828.2984298"
+        },
+        "reserve_in_usd": "2207847.0321"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "base_0xb20000000000000000000078ee7ce2fe4908108c",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "aero-slipstream-base",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "base_0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "0.394297997610637",
+        "base_token_price_native_currency": "0.000236180351044093",
+        "quote_token_price_usd": "1.00135270671516",
+        "quote_token_price_native_currency": "0.000600990719263436",
+        "base_token_price_quote_token": "0.392985022",
+        "quote_token_price_base_token": "2.5446262426",
+        "address": "0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
+        "name": "AERO / USDC 0.015%",
+        "pool_created_at": "2026-10-22T03:16:47Z",
+        "fdv_usd": "851093364.156974",
+        "market_cap_usd": "312702454.098457",
+        "price_change_percentage": {
+          "m5": "-0.098",
+          "m15": "0.184",
+          "m30": "-0.978",
+          "h1": "-0.301",
+          "h6": "0.584",
+          "h24": "-2.764"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 6,
+            "sells": 14,
+            "buyers": 6,
+            "sellers": 11,
+            "unique_traders": 17
+          },
+          "m15": {
+            "buys": 48,
+            "sells": 117,
+            "buyers": 32,
+            "sellers": 87,
+            "unique_traders": 116
+          },
+          "m30": {
+            "buys": 109,
+            "sells": 219,
+            "buyers": 62,
+            "sellers": 141,
+            "unique_traders": 186
+          },
+          "h1": {
+            "buys": 396,
+            "sells": 585,
+            "buyers": 93,
+            "sellers": 270,
+            "unique_traders": 334
+          },
+          "h6": {
+            "buys": 2376,
+            "sells": 3305,
+            "buyers": 374,
+            "sellers": 717,
+            "unique_traders": 904
+          },
+          "h24": {
+            "buys": 12254,
+            "sells": 15626,
+            "buyers": 1111,
+            "sellers": 1597,
+            "unique_traders": 2046
+          }
+        },
+        "volume_usd": {
+          "m5": "2902.0752734244",
+          "m15": "33277.6412985291",
+          "m30": "74362.2789276245",
+          "h1": "217497.525935758",
+          "h6": "1203833.72143566",
+          "h24": "5747227.09372925"
+        },
+        "reserve_in_usd": "942870.6075"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "base_0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "aero-slipstream-base",
+            "type": "dex"
+          }
+        }
+      }
+    }
+  ]
+}

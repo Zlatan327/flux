@@ -1,0 +1,1124 @@
+{
+  "timestamp": "2026-12-02T09:50:38.773Z",
+  "probeName": "onchain-category-pools",
+  "endpoint": "/api/v3/onchain/categories/pump-fun/pools",
+  "method": "GET",
+  "requestUrl": "https://pro-api.coingecko.com/api/v3/onchain/categories/pump-fun/pools?page=1",
+  "status": 200,
+  "ok": true,
+  "latencyMs": 1330,
+  "headers": {
+    "accept-ranges": "bytes",
+    "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept, Authorization",
+    "access-control-allow-methods": "POST, PUT, DELETE, GET, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "link, per-page, total",
+    "access-control-request-method": "*",
+    "cache-control": "max-age=30, public, must-revalidate, s-maxage=30",
+    "cf-cache-status": "MISS",
+    "cf-ray": "a6396db49a09d2e1-CPT",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-length": "4937",
+    "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+    "content-type": "application/json; charset=utf-8",
+    "cross-origin-opener-policy": "same-origin",
+    "cross-origin-resource-policy": "cross-origin",
+    "date": "Wed, 02 Dec 2026 09:50:39 GMT",
+    "etag": "W/\"1ba74057557ddb35d8b27741365970f5\"",
+    "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "cloudflare",
+    "vary": "Accept-Encoding, Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-request-id": "7cb42a92-9c3c-43d5-819c-f844fc26d8b9",
+    "x-runtime": "0.580432",
+    "x-xss-protection": "0"
+  },
+  "body": {
+    "data": [
+      {
+        "id": "solana_Za1wzsSfSw244XRUnHmaUxV6yap6i2J7hRHvxWykiyJ",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000000349972718660706897645134362744875447707807243596384237924933207",
+          "base_token_price_native_currency": "0.00000000528652599753838",
+          "quote_token_price_usd": "72.384233603725009283441531187117660319676182049",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000005286525998",
+          "quote_token_price_base_token": "189160140.414639",
+          "address": "Za1wzsSfSw244XRUnHmaUxV6yap6i2J7hRHvxWykiyJ",
+          "name": "JUM / SOL",
+          "pool_created_at": "2026-12-02T09:50:23Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-26.162",
+            "m15": "-26.162",
+            "m30": "-26.162",
+            "h1": "-26.162",
+            "h6": "-26.162",
+            "h24": "-26.162"
+          },
+          "reserve_in_usd": "302.237226114646",
+          "h24_volume_usd": "19.2373497245",
+          "h24_tx_count": 10
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_333xy8ipcFNpzLByitstEaLZL49wK6QDR91sa57ppump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_3QJbq1PCB8tqWqbznkUirtaEo5KMxhWVzx7JLWeysC7P",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000000305852453124963349342344058486429740330945972447803929120883196",
+          "base_token_price_native_currency": "0.000000004225401553595",
+          "quote_token_price_usd": "72.384233603725009283441531187117660319676182049",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000004225401554",
+          "quote_token_price_base_token": "236663897.458265",
+          "address": "3QJbq1PCB8tqWqbznkUirtaEo5KMxhWVzx7JLWeysC7P",
+          "name": "SATINU / SOL",
+          "pool_created_at": "2026-12-02T09:50:22Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-29.198",
+            "m15": "-29.198",
+            "m30": "-29.198",
+            "h1": "-29.198",
+            "h6": "-29.198",
+            "h24": "-29.198"
+          },
+          "reserve_in_usd": "267.77442534494",
+          "h24_volume_usd": "146.2603305562",
+          "h24_tx_count": 4
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_6SoRP8KLQFHaashyqkkRK2CAWhgqH4PK6mKpHpXHpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_7txF8yiTVqmBG1aWhpPn3jytiZ2XbTYm27RwzbkPi6pT",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000532247976941090395191995855135182114540804058112896441664679139",
+          "base_token_price_native_currency": "0.0000000754385318758987",
+          "quote_token_price_usd": "72.384233603725009283441531187117660319676182049",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000007543853188",
+          "quote_token_price_base_token": "13255825.3074843",
+          "address": "7txF8yiTVqmBG1aWhpPn3jytiZ2XbTYm27RwzbkPi6pT",
+          "name": "Comeandsee / SOL",
+          "pool_created_at": "2026-12-02T09:50:13Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "108.983",
+            "m15": "108.983",
+            "m30": "108.983",
+            "h1": "108.983",
+            "h6": "108.983",
+            "h24": "108.983"
+          },
+          "reserve_in_usd": "1305.9132",
+          "h24_volume_usd": "112.4867675038",
+          "h24_tx_count": 45
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_2gTusVvspu5VPBkEYLKpmu37jiCdwaKJBYJKaXKgpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_DAFt2ZxgmBdJpjxvm61uw753f33HyhZoZrGV2xe4ryKE",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000254312991411816969164881349996450269351790941544756590020605474",
+          "base_token_price_native_currency": "0.0000000351398054090575",
+          "quote_token_price_usd": "72.371769977492823962097778781184804150166540658",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000003513980541",
+          "quote_token_price_base_token": "28457755.7661217",
+          "address": "DAFt2ZxgmBdJpjxvm61uw753f33HyhZoZrGV2xe4ryKE",
+          "name": "IBN / SOL",
+          "pool_created_at": "2026-12-02T09:50:00Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "24.638",
+            "m15": "24.638",
+            "m30": "24.638",
+            "h1": "24.638",
+            "h6": "24.638",
+            "h24": "24.638"
+          },
+          "reserve_in_usd": "1989.53",
+          "h24_volume_usd": "156.6499767301",
+          "h24_tx_count": 26
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_91VbTm2qyNJxCFCPQ8HWBWC87PkSFJF5P55EPtYzpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_4H5yXWKhZU2YeS75Dz8zQZ6Vw9nN7c4D5mLeufQzyU1y",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000204020617300877208670345035770916982116532901695732858732751662",
+          "base_token_price_native_currency": "0.000000028185763781737",
+          "quote_token_price_usd": "72.384278418267451454621083413796685152062313954",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000002818576378",
+          "quote_token_price_base_token": "35478903.7382039",
+          "address": "4H5yXWKhZU2YeS75Dz8zQZ6Vw9nN7c4D5mLeufQzyU1y",
+          "name": "dogbaton / SOL",
+          "pool_created_at": "2026-12-02T09:49:53Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "reserve_in_usd": "1618.08751581326",
+          "h24_volume_usd": "17.6128687883",
+          "h24_tx_count": 1
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_7vfuQ6oP3A4KLDEv4J3rPR3uRu3pNu67C73wbE9Kpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_8eDdSukkKbJLe34QhJbL5ZHLiZB9eiRLwF8RvcE6Njzo",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.0000000183699047676378857075988183751833782749804941277160383901222757",
+          "base_token_price_native_currency": "0.000000000253826817382823",
+          "quote_token_price_usd": "72.371804354826199225158631924028373165702988029",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.0000000002538268174",
+          "quote_token_price_base_token": "3939694041.4369",
+          "address": "8eDdSukkKbJLe34QhJbL5ZHLiZB9eiRLwF8RvcE6Njzo",
+          "name": "$ABU / SOL",
+          "pool_created_at": "2026-12-02T09:49:53Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-99.108",
+            "m15": "-99.108",
+            "m30": "-99.108",
+            "h1": "-99.108",
+            "h6": "-99.108",
+            "h24": "-99.108"
+          },
+          "reserve_in_usd": "19.4306",
+          "h24_volume_usd": "169.5101918487",
+          "h24_tx_count": 60
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_HVNE49TicY7bqN1jjGQcYEBxApXz9qkTNQgv9oMypump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_B1kjy6Agq9sNvu7M2sRHh6umA6THVXPvc5us54NCVWyb",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000118943793477231293672597496750716824308030332843499928325747021",
+          "base_token_price_native_currency": "0.0000000211059843393223",
+          "quote_token_price_usd": "72.384233603725009283441531187117660319676182049",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000002110598434",
+          "quote_token_price_base_token": "47379927.1298099",
+          "address": "B1kjy6Agq9sNvu7M2sRHh6umA6THVXPvc5us54NCVWyb",
+          "name": "TRENCHKKIT / SOL",
+          "pool_created_at": "2026-12-02T09:49:42Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-26.754",
+            "m15": "-26.754",
+            "m30": "-26.754",
+            "h1": "-26.754",
+            "h6": "-26.754",
+            "h24": "-26.754"
+          },
+          "reserve_in_usd": "1182.4638",
+          "h24_volume_usd": "24.1370084883",
+          "h24_tx_count": 6
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_Cvuy3HF2hA6AGUZ81JGaYfpdsCZBUG6mrogo4tMvpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_BWjFiJUaJhmpyVmwt9DiG8V35cECrQEyTW2N421tjHSd",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000000385035938721613456580214203791386257044235490815481076108997655",
+          "base_token_price_native_currency": "0.00000000532257652341343",
+          "quote_token_price_usd": "72.340141476197149300995148016612053136654825813",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000005322576523",
+          "quote_token_price_base_token": "187878933.370166",
+          "address": "BWjFiJUaJhmpyVmwt9DiG8V35cECrQEyTW2N421tjHSd",
+          "name": "$KATA / SOL",
+          "pool_created_at": "2026-12-02T09:49:39Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-62.656",
+            "m15": "-62.656",
+            "m30": "-62.656",
+            "h1": "-62.656",
+            "h6": "-62.656",
+            "h24": "-62.656"
+          },
+          "reserve_in_usd": "803.9423",
+          "h24_volume_usd": "120.8712487534",
+          "h24_tx_count": 13
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_GXxzuVSwrKBDfr5UKCFARASMJteQFhpaEDP49wqqpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_Bzd6LkdgiBv4jKaJgdjejutSpuSbLt4HAgAjvhSSwTiW",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000556417780836519639604386340976548499448985902920097909810667364",
+          "base_token_price_native_currency": "0.0000000700124314058773",
+          "quote_token_price_usd": "72.384233603725009283441531187117660319676182049",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000007001243141",
+          "quote_token_price_base_token": "14283177.7145802",
+          "address": "Bzd6LkdgiBv4jKaJgdjejutSpuSbLt4HAgAjvhSSwTiW",
+          "name": "BAGR / SOL",
+          "pool_created_at": "2026-12-02T09:49:39Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "167.835",
+            "m15": "167.835",
+            "m30": "167.835",
+            "h1": "167.835",
+            "h6": "167.835",
+            "h24": "167.835"
+          },
+          "reserve_in_usd": "3280.6182",
+          "h24_volume_usd": "3863.8061258588",
+          "h24_tx_count": 138
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_7JUEw6yTjshCiRLEoLkWR4VpCfBxH1uZKeunWDqLpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_5QgLFuRWtB4fJBsbPqngRD1XpzFd8rGuobbwLrVfPp9N",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000000165669358673875791773890725204919735200115545009315523843540504",
+          "base_token_price_native_currency": "0.00000000228914207828121",
+          "quote_token_price_usd": "72.371811363612611498263056408727059959479639256",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000002289142078",
+          "quote_token_price_base_token": "436844881.533454",
+          "address": "5QgLFuRWtB4fJBsbPqngRD1XpzFd8rGuobbwLrVfPp9N",
+          "name": "GLO / SOL",
+          "pool_created_at": "2026-12-02T09:49:38Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-91.83",
+            "m15": "-91.83",
+            "m30": "-91.83",
+            "h1": "-91.83",
+            "h6": "-91.83",
+            "h24": "-91.83"
+          },
+          "reserve_in_usd": "125.4161",
+          "h24_volume_usd": "153.5039580198",
+          "h24_tx_count": 54
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_6k8DpSL8ivFLigMChc3TWunTjiEnWkiNd5Cc8jLMpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_De44TCt4JGD9UqJzvbcRyEHdyfxtmf2CJZpsFMPBs7c1",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000000312022647491211519171400518715856118394093703388474940764739034",
+          "base_token_price_native_currency": "0.00000000431327118144882",
+          "quote_token_price_usd": "72.340141476197149300995148016612053136654825813",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000004313271181",
+          "quote_token_price_base_token": "231842598.791598",
+          "address": "De44TCt4JGD9UqJzvbcRyEHdyfxtmf2CJZpsFMPBs7c1",
+          "name": "$HUMAN / SOL",
+          "pool_created_at": "2026-12-02T09:49:35Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-84.612",
+            "m15": "-84.612",
+            "m30": "-84.612",
+            "h1": "-84.612",
+            "h6": "-84.612",
+            "h24": "-84.612"
+          },
+          "reserve_in_usd": "191.9401",
+          "h24_volume_usd": "135.6238214032",
+          "h24_tx_count": 65
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_Gj2sJHpYBB7L6JskuyAz6zReDneWFUvQ4Ru86Xmrpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_4jfpy6PMasYqEdU2hufTX668G2RG7gLNVCbQBUNE5KEd",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000000354828165976525572716646320131414918988310233592663315930000394",
+          "base_token_price_native_currency": "0.00000000490199558366849",
+          "quote_token_price_usd": "72.384431997179359069519565262520265360931124658",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000004901995584",
+          "quote_token_price_base_token": "203998551.800333",
+          "address": "4jfpy6PMasYqEdU2hufTX668G2RG7gLNVCbQBUNE5KEd",
+          "name": "RAINRO / SOL",
+          "pool_created_at": "2026-12-02T09:49:29Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-85.14",
+            "m15": "-85.14",
+            "m30": "-85.14",
+            "h1": "-85.14",
+            "h6": "-85.14",
+            "h24": "-85.14"
+          },
+          "reserve_in_usd": "313.5852",
+          "h24_volume_usd": "758.9897470318",
+          "h24_tx_count": 32
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_7sfRo46D3jUNwNY7uK1uMFNwvY3pr2vZf36xYGKGpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_F23qm3rBnH8dqQZbW932o79dnKmrmASnmwGLPYJKtm4u",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000000676807177460111681710710234509176709089806600527926536459064149",
+          "base_token_price_native_currency": "0.0000000000935590066108467",
+          "quote_token_price_usd": "72.340141476197149300995148016612053136654825813",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000000009355900661",
+          "quote_token_price_base_token": "10688441831.789",
+          "address": "F23qm3rBnH8dqQZbW932o79dnKmrmASnmwGLPYJKtm4u",
+          "name": "SATINU / SOL",
+          "pool_created_at": "2026-12-02T09:49:18Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-99.447",
+            "m15": "-99.447",
+            "m30": "-99.447",
+            "h1": "-99.447",
+            "h6": "-99.447",
+            "h24": "-99.447"
+          },
+          "reserve_in_usd": "49.1187",
+          "h24_volume_usd": "1280.9945566201",
+          "h24_tx_count": 346
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_55LzQQtr7NWL7vk8Trx4PSDMU6XgotYsew7niUsfpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_4MHBUi2VVv1vMg2ejTvEbrUG1KrGuLfvoV8r9Knpjpq4",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000000176723813193800957118978244238152539950397993338003333165056799",
+          "base_token_price_native_currency": "0.00000000185193780325072",
+          "quote_token_price_usd": "72.384233603725009283441531187117660319676182049",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000001851937803",
+          "quote_token_price_base_token": "539974937.735324",
+          "address": "4MHBUi2VVv1vMg2ejTvEbrUG1KrGuLfvoV8r9Knpjpq4",
+          "name": "Beffet / SOL",
+          "pool_created_at": "2026-12-02T09:49:14Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-93.379",
+            "m15": "-93.379",
+            "m30": "-93.379",
+            "h1": "-93.379",
+            "h6": "-93.379",
+            "h24": "-93.379"
+          },
+          "reserve_in_usd": "92.306",
+          "h24_volume_usd": "674.2777142983",
+          "h24_tx_count": 148
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_43AcoWfNArHieczpLC7uH6oeJXnchVLGTmhBk1smpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_EDe62HTCEg6vdy3kvxvPiGyfrQRRE2rCJv24zpiACyNA",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000203053628282592005820831985425392623095908207395547736651246271",
+          "base_token_price_native_currency": "0.0000000282371267802988",
+          "quote_token_price_usd": "72.384233603725009283441531187117660319676182049",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000002823712678",
+          "quote_token_price_base_token": "35414368.0332839",
+          "address": "EDe62HTCEg6vdy3kvxvPiGyfrQRRE2rCJv24zpiACyNA",
+          "name": "WEEK / SOL",
+          "pool_created_at": "2026-12-02T09:49:14Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0.725",
+            "m15": "0.725",
+            "m30": "0.725",
+            "h1": "0.725",
+            "h6": "0.725",
+            "h24": "0.725"
+          },
+          "reserve_in_usd": "1620.6992",
+          "h24_volume_usd": "21.3885040481",
+          "h24_tx_count": 3
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_GC4btdDCNGs8bZrd8ahe7BTbkXD6NKPiqnRoHGYapump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_5SQUjL4r1c2anq19yFkbJAuyPuXjEfPcLwMYvkyJqatL",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000202433530091176554686778786305336640013775947963506883167684877",
+          "base_token_price_native_currency": "0.0000000279676622151475",
+          "quote_token_price_usd": "72.381283975010586478103102027256138739721936627",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000002796766222",
+          "quote_token_price_base_token": "35755580.5811468",
+          "address": "5SQUjL4r1c2anq19yFkbJAuyPuXjEfPcLwMYvkyJqatL",
+          "name": "TILTED / SOL",
+          "pool_created_at": "2026-12-02T09:49:10Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-6.566",
+            "m15": "-6.566",
+            "m30": "-6.566",
+            "h1": "-6.566",
+            "h6": "-6.566",
+            "h24": "-6.566"
+          },
+          "reserve_in_usd": "1605.5531",
+          "h24_volume_usd": "186.0832257672",
+          "h24_tx_count": 39
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_yJzsdc7NCup2H3TFZ6fsvYBZJan94cfVRRy421xpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_51ve1DCwS52ncJZ9Ty9z1QtFykR63GoYrqJgznVZ13pX",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000206906109169005759729591282711144023704031002374948408465383418",
+          "base_token_price_native_currency": "0.0000000286032152842507",
+          "quote_token_price_usd": "72.336661145549831987212814289251304017329968357",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000002860321528",
+          "quote_token_price_base_token": "34961104.5493411",
+          "address": "51ve1DCwS52ncJZ9Ty9z1QtFykR63GoYrqJgznVZ13pX",
+          "name": "BAWG / SOL",
+          "pool_created_at": "2026-12-02T09:49:07Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0",
+            "m15": "0",
+            "m30": "0",
+            "h1": "0",
+            "h6": "0",
+            "h24": "0"
+          },
+          "reserve_in_usd": "1640.97235181938",
+          "h24_volume_usd": "50.0027170169",
+          "h24_tx_count": 1
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_28PNaQuQLS73s1v1SJ8u6XDNKcYeR3AgnByGjRu9pump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_J3vWot7gyQef5fxzR8UTbTyAhzwDBn8rSvQagx3SmJmE",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.000001036414677483235710766010745486285192087850015352093608334689",
+          "base_token_price_native_currency": "0.0000000158985821603694",
+          "quote_token_price_usd": "72.3842189509417876933359818031483650065344547",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000001589858216",
+          "quote_token_price_base_token": "62898690.5821522",
+          "address": "J3vWot7gyQef5fxzR8UTbTyAhzwDBn8rSvQagx3SmJmE",
+          "name": "QUEEN / SOL",
+          "pool_created_at": "2026-12-02T09:49:01Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-43.371",
+            "m15": "-43.371",
+            "m30": "-43.371",
+            "h1": "-43.371",
+            "h6": "-43.371",
+            "h24": "-43.371"
+          },
+          "reserve_in_usd": "1475.0239",
+          "h24_volume_usd": "254.2505247505",
+          "h24_tx_count": 96
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_Fsy8FPXFbQ357Rau2ur6pLKK6Vi7F3nXsuySVcjHpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_BxYgEusmjYKnjZGMDfHjkRNNFXDtUnPnyhngCyUBXDQS",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.0000020249781655851996274506965702271872720228004318923024058419301",
+          "base_token_price_native_currency": "0.0000000279972727108734",
+          "quote_token_price_usd": "72.327693718493881585049919105966124358163152655",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.00000002799727271",
+          "quote_token_price_base_token": "35717764.7382642",
+          "address": "BxYgEusmjYKnjZGMDfHjkRNNFXDtUnPnyhngCyUBXDQS",
+          "name": "$FRUITY1 / SOL",
+          "pool_created_at": "2026-12-02T09:48:58Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "0.096",
+            "m15": "0.096",
+            "m30": "0.096",
+            "h1": "0.096",
+            "h6": "0.096",
+            "h24": "0.096"
+          },
+          "reserve_in_usd": "1606.9871",
+          "h24_volume_usd": "2.9600436761",
+          "h24_tx_count": 3
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_4HeiW6sEDdLFKKTZnjozaHGSdSG9R9y9kLeiC9d7pump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_EanQgkrTuVXQBRdTACsRpWcwJcgwQaw2oNc2anyPKKvj",
+        "type": "pool",
+        "attributes": {
+          "base_token_price_usd": "0.00000009475072016384259339914906658354976926120460474329317413575802",
+          "base_token_price_native_currency": "0.00000000131001992797466",
+          "quote_token_price_usd": "72.327693755262765101163732107144906144358787697",
+          "quote_token_price_native_currency": "1.0",
+          "base_token_price_quote_token": "0.000000001310019928",
+          "quote_token_price_base_token": "763347166.440466",
+          "address": "EanQgkrTuVXQBRdTACsRpWcwJcgwQaw2oNc2anyPKKvj",
+          "name": "COIN / SOL",
+          "pool_created_at": "2026-12-02T09:48:49Z",
+          "fdv_usd": null,
+          "market_cap_usd": null,
+          "price_change_percentage": {
+            "m5": "-95.32",
+            "m15": "-95.32",
+            "m30": "-95.32",
+            "h1": "-95.32",
+            "h6": "-95.32",
+            "h24": "-95.32"
+          },
+          "reserve_in_usd": "75.0998",
+          "h24_volume_usd": "859.442268704",
+          "h24_tx_count": 162
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_ArikN5EszzZM5BGfLhrai6v8YgUtvepL15sL9PKcpump",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "network": {
+            "data": {
+              "id": "solana",
+              "type": "network"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

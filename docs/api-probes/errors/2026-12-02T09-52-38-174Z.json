@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-02T09:52:38.166Z",
+  "probeName": "error-missing-key",
+  "endpoint": "/api/v3/coins/categories",
+  "method": "GET",
+  "requestUrl": "https://pro-api.coingecko.com/api/v3/coins/categories",
+  "status": 401,
+  "ok": false,
+  "latencyMs": 474,
+  "headers": {
+    "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+    "cf-ray": "a63970a49ef48e2e-CPT",
+    "connection": "keep-alive",
+    "content-length": "65",
+    "content-type": "application/json",
+    "date": "Wed, 02 Dec 2026 09:52:39 GMT",
+    "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+    "referrer-policy": "same-origin",
+    "server": "cloudflare",
+    "x-frame-options": "SAMEORIGIN"
+  },
+  "body": {
+    "status": {
+      "error_code": 10002,
+      "error_message": "API Key Missing"
+    }
+  }
+}

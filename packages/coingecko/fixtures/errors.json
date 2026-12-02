@@ -1,0 +1,56 @@
+{
+  "missingKey": {
+    "status": 401,
+    "body": {
+      "status": {
+        "error_code": 10002,
+        "error_message": "API Key Missing"
+      }
+    }
+  },
+  "wrongHeaderOnProHost": {
+    "status": 401,
+    "body": {
+      "status": {
+        "error_code": 10002,
+        "error_message": "API Key Missing"
+      }
+    }
+  },
+  "wrongHostDemoHeaderOnchain": {
+    "status": 400,
+    "body": {
+      "timestamp": "2026-12-02T09:52:40.751+00:00",
+      "error_code": 10010,
+      "status": {
+        "error_message": "If you are using Pro API key, please change your root URL from api.coingecko.com to pro-api.coingecko.com  Please refer here for more details: https://docs.coingecko.com/reference/authentication"
+      }
+    }
+  },
+  "invalidCategoryMarketParam": {
+    "status": 404,
+    "body": {
+      "status": 404,
+      "error": "Not Found"
+    }
+  },
+  "invalidPoolDetail": {
+    "status": 404,
+    "body": {
+      "status": {
+        "timestamp": "2026-12-02T09:52:41.775Z",
+        "error_code": 404,
+        "error_message": "Not found"
+      }
+    }
+  },
+  "rateLimit429": {
+    "status": 429,
+    "headers": {
+      "x-ratelimit-limit": "500",
+      "x-ratelimit-remaining": "0",
+      "x-ratelimit-reset": "2026-12-02 09:53:00 +0000"
+    },
+    "body": "Throttled\n"
+  }
+}

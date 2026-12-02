@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-12-02T09:52:52.280Z",
+  "probeName": "rate-limit",
+  "endpoint": "/api/v3/ping",
+  "method": "GET",
+  "requestUrl": "https://pro-api.coingecko.com/api/v3/ping",
+  "status": 429,
+  "ok": false,
+  "latencyMs": 4966,
+  "headers": {
+    "cf-cache-status": "BYPASS",
+    "cf-ray": "a63970f8ee3c52ad-CPT",
+    "connection": "keep-alive",
+    "content-length": "10",
+    "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+    "cross-origin-opener-policy": "same-origin",
+    "cross-origin-resource-policy": "cross-origin",
+    "date": "Wed, 02 Dec 2026 09:52:52 GMT",
+    "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
+    "server": "cloudflare",
+    "vary": "Origin",
+    "x-ratelimit-limit": "500",
+    "x-ratelimit-remaining": "0",
+    "x-ratelimit-reset": "2026-12-02 09:53:00 +0000"
+  },
+  "body": {
+    "maxRequests": 650,
+    "concurrency": 50,
+    "totalRequestsSent": 540,
+    "totalElapsedMs": 4966,
+    "achievedRpm": 6524,
+    "statusCounts": {
+      "200": 495,
+      "429": 45
+    },
+    "first429": {
+      "atRequest": 496,
+      "elapsedMs": 4589,
+      "headers": {
+        "cf-cache-status": "BYPASS",
+        "cf-ray": "a63970f8ee3c52ad-CPT",
+        "connection": "keep-alive",
+        "content-length": "10",
+        "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Wed, 02 Dec 2026 09:52:52 GMT",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
+        "server": "cloudflare",
+        "vary": "Origin",
+        "x-ratelimit-limit": "500",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "2026-12-02 09:53:00 +0000"
+      },
+      "body": "Throttled\n"
+    }
+  }
+}

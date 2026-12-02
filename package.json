@@ -2,6 +2,7 @@
   "name": "flux",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "packageManager": "pnpm@12.11.2",
   "engines": {
     "node": "24.x",
@@ -9,12 +10,13 @@
   },
   "scripts": {
     "verify": "pnpm typecheck && pnpm lint && pnpm test && pnpm build",
-    "typecheck": "pnpm -r typecheck",
+    "typecheck": "pnpm -r typecheck && tsc -p scripts/tsconfig.json --noEmit",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "format": "biome format --write .",
     "test": "pnpm -r test",
     "build": "pnpm --filter \"./packages/*\" build && pnpm --filter @flux/web build",
+    "probe": "pnpm --filter @flux/core build && node scripts/probe.ts",
     "prepare": "husky"
   },
   "lint-staged": {
@@ -22,6 +24,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
+    "@flux/core": "workspace:*",
     "@types/node": "^24.19.4",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
