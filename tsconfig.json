@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "files": [],
+  "references": [
+    { "path": "./packages/core" },
+    { "path": "./packages/coingecko" },
+    { "path": "./packages/db" },
+    { "path": "./packages/ingest" },
+    { "path": "./apps/web" }
+  ]
+}
