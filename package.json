@@ -18,7 +18,7 @@
     "prepare": "husky"
   },
   "lint-staged": {
-    "*.{ts,tsx,js,jsx,mjs,cjs,json,css}": "node ./node_modules/@biomejs/biome/bin/biome check --write --no-errors-on-unmatched"
+    "*.{ts,tsx,js,jsx,mjs,cjs,json,css,md}": "node ./node_modules/@biomejs/biome/bin/biome check --write --no-errors-on-unmatched"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
