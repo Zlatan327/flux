@@ -5,75 +5,73 @@ Put this plan in the repo as docs/BUILD_PLAN.md. It is the source of truth.
 The agent works on one slice at a time. A slice is a unit that ends in a verifiable, committed, working state.
 At every STOP marker the agent must halt, update docs/STATE.md, commit, tag, and wait. That is the only place you switch models.
 A slice is done only when pnpm verify passes and the slice's acceptance checks pass. "It looks right" is not done.
-
 1. Roadmap (frontend is last)
-   | Phase | Name | Ends with |
-   | 1 | Foundation & Data Spine | Real CoinGecko data flowing into Postgres on a schedule, validated, observable, deployed to Vercel preview |
-   | 2 | Scoring Engine | Six scoring dimensions as pure, tested functions; ranked, explainable output from stored data |
-   | 3 | Plan Engine | 30/60/90 plan generator: templates plus schema-constrained LLM, validated milestones |
-   | 4 | Product API, Accounts, Monitoring | Auth, saved ideas and plans, change detection, material-change notifications, backend hardening |
-   | 5 | Frontend | Radar, Plan, Changes, Profile screens on top of a finished, tested API; launch checklist |
-   Nothing in phases 2–5 is started during Phase 1. No UI, no scoring, no auth, no LLM calls in Phase 1.
+| Phase   | Name   | Ends with   |
+| 1   | Foundation & Data Spine   | Real CoinGecko data flowing into Postgres on a schedule, validated, observable, deployed to Vercel preview   |
+| 2   | Scoring Engine   | Six scoring dimensions as pure, tested functions; ranked, explainable output from stored data   |
+| 3   | Plan Engine   | 30/60/90 plan generator: templates plus schema-constrained LLM, validated milestones   |
+| 4   | Product API, Accounts, Monitoring   | Auth, saved ideas and plans, change detection, material-change notifications, backend hardening   |
+| 5   | Frontend   | Radar, Plan, Changes, Profile screens on top of a finished, tested API; launch checklist   |
+Nothing in phases 2–5 is started during Phase 1. No UI, no scoring, no auth, no LLM calls in Phase 1.
 2. Engineering principles (non-negotiable)
-   Real data or nothing. No fabricated API fields, no placeholder numbers, no fake "sample" responses presented as live. Every external response shape comes from a recorded real response (slice 1.2).
-   Validate at every boundary. All external input (CoinGecko, env, HTTP requests) passes through Zod schemas. Internal code works with typed, validated data only.
-   Pure core, thin shell. Business logic lives in framework-free packages. Next.js route handlers only parse, call, and respond.
-   Idempotent and resumable. Any job can be re-run or interrupted without corrupting data.
-   Fail loudly. Unknown API fields or schema drift raise structured errors and are logged. Never silently coerce.
-   LLMs never produce market data. Market numbers come only from the database. (Matters in Phase 3; the rule is set now.)
-   Small reversible steps. One slice per branch or commit group, tagged at the end.
-   Decisions are written down. Every non-obvious choice becomes a short ADR in docs/DECISIONS.md.
+Real data or nothing. No fabricated API fields, no placeholder numbers, no fake "sample" responses presented as live. Every external response shape comes from a recorded real response (slice 1.2).
+Validate at every boundary. All external input (CoinGecko, env, HTTP requests) passes through Zod schemas. Internal code works with typed, validated data only.
+Pure core, thin shell. Business logic lives in framework-free packages. Next.js route handlers only parse, call, and respond.
+Idempotent and resumable. Any job can be re-run or interrupted without corrupting data.
+Fail loudly. Unknown API fields or schema drift raise structured errors and are logged. Never silently coerce.
+LLMs never produce market data. Market numbers come only from the database. (Matters in Phase 3; the rule is set now.)
+Small reversible steps. One slice per branch or commit group, tagged at the end.
+Decisions are written down. Every non-obvious choice becomes a short ADR in docs/DECISIONS.md.
 3. Stack decisions for Phase 1
-   | Concern | Choice | Why |
-   | Language | TypeScript (strict), Node 22 LTS | One language end to end; strong typing for agents |
-   | Monorepo | pnpm workspaces | Keeps core logic separate from the Next.js shell |
-   | App shell | Next.js (App Router), route handlers only in Phase 1 | Native fit for Vercel; the frontend is added in Phase 5 without restructuring |
-   | Database | Postgres via Vercel Marketplace (Neon), local Postgres in Docker for dev | Serverless-friendly, branching for previews |
-   | ORM and migrations | Drizzle ORM and drizzle-kit | SQL-close, typed, reviewable migrations |
-   | Validation | Zod | Runtime schemas double as TypeScript types |
-   | Testing | Vitest | Fast; works for unit, contract, and integration tests |
-   | Lint and format | Biome (or ESLint and Prettier if you prefer) | One fast tool; enforced in CI |
-   | Logging | pino (structured JSON) | Readable in Vercel logs; correlation ids |
-   | CI | GitHub Actions | Runs pnpm verify on every PR |
-   | Deploy | Vercel (preview per PR, production from main) | As you specified |
-   If an agent wants to deviate, it writes an ADR and stops for your approval. It does not swap the stack silently.
-   Vercel constraints that shape the design
-   Vercel is serverless. There are no long-running worker processes, so the plan avoids queue workers that poll forever.
-   Ingestion runs as scheduled route handlers (/api/cron/*). Each invocation must finish inside the function duration limit (verified at time of writing: 300 s on Hobby, 800 s on Pro with Fluid compute; re-check before you rely on it).
-   Vercel Cron on Hobby runs at most once per day and fires anywhere within the scheduled hour; an expression that runs more often fails the deployment. On Pro the minimum is once per minute. Vercel is migrating Cron Jobs to "Schedules" (beta), which can run Hobby projects every 15 minutes with a jitter window.
-   Therefore: design jobs as small, chunked, idempotent steps that a scheduler can call repeatedly. The scheduler is swappable: Vercel Cron, Vercel Schedules, or a GitHub Actions cron that calls the same endpoint with a secret. The job code does not care.
-   Use the pooled Postgres connection string in serverless functions. Keep connections short-lived.
-   CoinGecko constraints that shape the design (verify in slice 1.2)
-   The free Demo plan has a monthly cap of 10,000 call credits, and its per-minute limit is documented inconsistently (about 30 calls/min in some pages, 100 in others). Plan for the lower number and measure it. Demo also requires attribution and is not a commercial license, so a production product needs a paid plan (check current pricing).
-   Demo keys use api.coingecko.com; Pro keys use pro-api.coingecko.com. The key type and host must match or you get error 10002 or 10011.
-   Every request counts toward limits, including 4xx and 5xx responses. Retry carefully and keep a credit ledger.
-   The categories endpoint is believed to return only current and 24h figures. 7-day and 30-day momentum must therefore come from our own stored snapshots or from constituent-coin history. This means the data history Flux needs starts accumulating only when ingestion starts, which is why Phase 1 must ship early and run continuously.
-   On-chain DEX endpoints (pools, trending pools, per network) are part of the CoinGecko API family but plan availability must be confirmed by probe.
+| Concern   | Choice   | Why   |
+| Language   | TypeScript (strict), Node 22 LTS   | One language end to end; strong typing for agents   |
+| Monorepo   | pnpm workspaces   | Keeps core logic separate from the Next.js shell   |
+| App shell   | Next.js (App Router), route handlers only in Phase 1   | Native fit for Vercel; the frontend is added in Phase 5 without restructuring   |
+| Database   | Postgres via Vercel Marketplace (Neon), local Postgres in Docker for dev   | Serverless-friendly, branching for previews   |
+| ORM and migrations   | Drizzle ORM and drizzle-kit   | SQL-close, typed, reviewable migrations   |
+| Validation   | Zod   | Runtime schemas double as TypeScript types   |
+| Testing   | Vitest   | Fast; works for unit, contract, and integration tests   |
+| Lint and format   | Biome (or ESLint and Prettier if you prefer)   | One fast tool; enforced in CI   |
+| Logging   | pino (structured JSON)   | Readable in Vercel logs; correlation ids   |
+| CI   | GitHub Actions   | Runs pnpm verify on every PR   |
+| Deploy   | Vercel (preview per PR, production from main)   | As you specified   |
+If an agent wants to deviate, it writes an ADR and stops for your approval. It does not swap the stack silently.
+Vercel constraints that shape the design
+Vercel is serverless. There are no long-running worker processes, so the plan avoids queue workers that poll forever.
+Ingestion runs as scheduled route handlers (/api/cron/*). Each invocation must finish inside the function duration limit (verified at time of writing: 300 s on Hobby, 800 s on Pro with Fluid compute; re-check before you rely on it).
+Vercel Cron on Hobby runs at most once per day and fires anywhere within the scheduled hour; an expression that runs more often fails the deployment. On Pro the minimum is once per minute. Vercel is migrating Cron Jobs to "Schedules" (beta), which can run Hobby projects every 15 minutes with a jitter window.
+Therefore: design jobs as small, chunked, idempotent steps that a scheduler can call repeatedly. The scheduler is swappable: Vercel Cron, Vercel Schedules, or a GitHub Actions cron that calls the same endpoint with a secret. The job code does not care.
+Use the pooled Postgres connection string in serverless functions. Keep connections short-lived.
+CoinGecko constraints that shape the design (verify in slice 1.2)
+The free Demo plan has a monthly cap of 10,000 call credits, and its per-minute limit is documented inconsistently (about 30 calls/min in some pages, 100 in others). Plan for the lower number and measure it. Demo also requires attribution and is not a commercial license, so a production product needs a paid plan (check current pricing).
+Demo keys use api.coingecko.com; Pro keys use pro-api.coingecko.com. The key type and host must match or you get error 10002 or 10011.
+Every request counts toward limits, including 4xx and 5xx responses. Retry carefully and keep a credit ledger.
+The categories endpoint is believed to return only current and 24h figures. 7-day and 30-day momentum must therefore come from our own stored snapshots or from constituent-coin history. This means the data history Flux needs starts accumulating only when ingestion starts, which is why Phase 1 must ship early and run continuously.
+On-chain DEX endpoints (pools, trending pools, per network) are part of the CoinGecko API family but plan availability must be confirmed by probe.
 4. Multi-model handoff protocol
-   4.1 Files every agent reads first
-   In this order: AGENTS.md (rules), docs/BUILD_PLAN.md (this file), docs/STATE.md (where we are), docs/DECISIONS.md (why). Then run pnpm verify and confirm it is green before touching anything. If it is red, the first task is to fix that or report it.
-   4.2 AGENTS.md (created in slice 1.0) must contain
-   The principles in section 2, verbatim.
-   The rule: work on exactly one slice; stop at the STOP marker; never start the next slice.
-   The rule: if an API response, field, or library behavior is not verified by a fixture or the library's installed types, say so and probe it. Do not guess.
-   The rule: no TODO stubs that return fake data. An unimplemented path throws NotImplementedError.
-   The rule: never edit applied migrations; add a new one.
-   The rule: never commit secrets; .env.local is gitignored; .env.example is kept current.
-   The rule: dependencies are added deliberately; each new dependency is justified in the commit message.
-   The exact commands: pnpm verify, pnpm test, pnpm db:migrate, pnpm probe, pnpm ingest:once.
-   4.3 docs/STATE.md template (updated at every STOP)
+4.1 Files every agent reads first
+In this order: AGENTS.md (rules), docs/BUILD_PLAN.md (this file), docs/STATE.md (where we are), docs/DECISIONS.md (why). Then run pnpm verify and confirm it is green before touching anything. If it is red, the first task is to fix that or report it.
+4.2 AGENTS.md (created in slice 1.0) must contain
+The principles in section 2, verbatim.
+The rule: work on exactly one slice; stop at the STOP marker; never start the next slice.
+The rule: if an API response, field, or library behavior is not verified by a fixture or the library's installed types, say so and probe it. Do not guess.
+The rule: no TODO stubs that return fake data. An unimplemented path throws NotImplementedError.
+The rule: never edit applied migrations; add a new one.
+The rule: never commit secrets; .env.local is gitignored; .env.example is kept current.
+The rule: dependencies are added deliberately; each new dependency is justified in the commit message.
+The exact commands: pnpm verify, pnpm test, pnpm db:migrate, pnpm probe, pnpm ingest:once.
+4.3 docs/STATE.md template (updated at every STOP)
 # STATELast completed slice: 1.x (tag p1-s1x-done)Current branch / commit:verify status: green | red (details)What exists now (3–6 bullets, factual):Known issues / tech debt (with file paths):Open questions for the human:Next slice: 1.yNotes for the next agent (traps, quirks, things I verified):
-
 4.4 Switching models
 Switch only at a STOP, never mid-slice.
 The new agent's first message: "Read AGENTS.md, BUILD_PLAN.md, STATE.md, DECISIONS.md. Run pnpm verify. Summarise the state in 5 lines. Then begin slice X and stop at its STOP marker."
 Optional but recommended: at each STOP, run a cross-model review (a different model reviews the diff against the slice's acceptance list and reports defects; it does not edit).
 4.5 Suggested model routing
 This is a suggestion, not a rule. The slice gates keep quality consistent regardless of model.
-| Work type | Better fit |
-| Architecture, ingestion logic, rate limiting, idempotency, schema design (1.3, 1.4, 1.6) | Strongest reasoning model (Opus-class) |
-| Scaffolding, config, CI, boilerplate, test expansion, docs (1.0, 1.1, 1.7, 1.9) | Fast model (Flash-class) |
-| Cross-model review at STOP | A different model than the one that wrote the slice |
+| Work type   | Better fit   |
+| Architecture, ingestion logic, rate limiting, idempotency, schema design (1.3, 1.4, 1.6)   | Strongest reasoning model (Opus-class)   |
+| Scaffolding, config, CI, boilerplate, test expansion, docs (1.0, 1.1, 1.7, 1.9)   | Fast model (Flash-class)   |
+| Cross-model review at STOP   | A different model than the one that wrote the slice   |
 5. Pre-flight checklist (you do these, not the agent)
 ☐ GitHub repository created (private).
 ☐ Vercel account and project linked to the repo; decide Hobby vs Pro (Pro is needed for per-minute or hourly cron).
@@ -83,7 +81,7 @@ This is a suggestion, not a rule. The slice gates keep quality consistent regard
 ☐ Docker installed for local Postgres.
 ☐ Decide: do you want ingestion hourly (needs Pro and a paid CoinGecko plan) or daily (works on Hobby and Demo)? Phase 1 supports both through configuration.
 6. Target repository layout
-flux/ AGENTS.md docs/ BUILD_PLAN.md STATE.md DECISIONS.md api-probes/ runbooks/ apps/ web/ # Next.js; Phase 1: /api routes only app/api/health/route.ts app/api/cron/ingest/route.ts app/api/status/route.ts packages/ core/ # pure domain logic, types, errors, config schema coingecko/ # typed API client, rate limiter, ledger hooks db/ # drizzle schema, migrations, repositories ingest/ # snapshot pipeline, backfill, quality checks scripts/ # probe, ingest:once, seed, dev tools .github/workflows/ci.yml docker-compose.yml vercel.json
+flux/  AGENTS.md  docs/ BUILD_PLAN.md  STATE.md  DECISIONS.md  api-probes/  runbooks/  apps/    web/                 # Next.js; Phase 1: /api routes only      app/api/health/route.ts      app/api/cron/ingest/route.ts      app/api/status/route.ts  packages/    core/                # pure domain logic, types, errors, config schema    coingecko/           # typed API client, rate limiter, ledger hooks    db/                  # drizzle schema, migrations, repositories    ingest/              # snapshot pipeline, backfill, quality checks  scripts/               # probe, ingest:once, seed, dev tools  .github/workflows/ci.yml  docker-compose.yml  vercel.json
 PHASE 1 — Foundation & Data Spine
 Goal: a deployed, scheduled, observable pipeline that stores validated CoinGecko category, coin, trending, and on-chain data as time-series snapshots, with a curated opportunity registry on top. When Phase 1 ends, Flux has a trustworthy data layer and has started accumulating the history that scoring depends on.
 Out of scope in Phase 1: scoring, plan generation, auth, UI, LLM calls, notifications.
@@ -238,16 +236,16 @@ Phase 1 Definition of Done
 ☐ No stub returns fake data anywhere in the repository.
 ⛔ STOP — end of Phase 1. Tag p1-complete. Do not begin Phase 2 until you review the state.
 7. Risks and mitigations
-| Risk | Mitigation |
-| Plan or free tier cannot supply on-chain data | Found in slice 1.2 before anything depends on it; you decide to upgrade or redefine the dimension |
-| Monthly credit cap exhausted | Credit ledger, pre-run budgeting, tracked-category cap in config |
-| Hobby cron too infrequent for "durability" data | Daily snapshots are acceptable for 7d/30d trends; hourly needs Pro or an external scheduler; both supported |
-| Function times out mid-run | Step-based, resumable pipeline with a time budget below the limit |
-| History does not exist yet | Start ingestion early; backfill from constituent coins, clearly labelled as approximate |
-| API shape changes | Zod at the boundary, SchemaDriftError, drift table, contract tests |
-| Agent invents fields or behaviors | Slice 1.2 probes, fixtures as the only source of shapes, review at every STOP |
-| Free-tier licensing (attribution, no commercial license) | Treat Demo as development only; budget a paid plan before public launch |
-| Model switching loses context | AGENTS.md, STATE.md, ADRs, tags at every slice |
+| Risk   | Mitigation   |
+| Plan or free tier cannot supply on-chain data   | Found in slice 1.2 before anything depends on it; you decide to upgrade or redefine the dimension   |
+| Monthly credit cap exhausted   | Credit ledger, pre-run budgeting, tracked-category cap in config   |
+| Hobby cron too infrequent for "durability" data   | Daily snapshots are acceptable for 7d/30d trends; hourly needs Pro or an external scheduler; both supported   |
+| Function times out mid-run   | Step-based, resumable pipeline with a time budget below the limit   |
+| History does not exist yet   | Start ingestion early; backfill from constituent coins, clearly labelled as approximate   |
+| API shape changes   | Zod at the boundary, SchemaDriftError, drift table, contract tests   |
+| Agent invents fields or behaviors   | Slice 1.2 probes, fixtures as the only source of shapes, review at every STOP   |
+| Free-tier licensing (attribution, no commercial license)   | Treat Demo as development only; budget a paid plan before public launch   |
+| Model switching loses context   | AGENTS.md, STATE.md, ADRs, tags at every slice   |
 8. Starter prompt for your agent
 You are building Flux. Read AGENTS.md, docs/BUILD_PLAN.md, docs/STATE.md, and docs/DECISIONS.md. Run pnpm verify and confirm it is green. Then implement only slice 1.X, exactly as specified, including its acceptance checks. Do not guess API shapes; use recorded fixtures or probe. Do not start the next slice. When the acceptance checks pass, update docs/STATE.md, commit, tag, and stop with a short report: what was built, what you verified and how, what you could not verify, and any decisions that need my approval.
 (For slice 1.0 on an empty repo, tell the agent to create the docs/ files from section 4.2 and 4.3 first, copying this plan into docs/BUILD_PLAN.md.)
@@ -257,9 +255,7 @@ Flux is a decision and continuity tool that tells crypto builders the best place
 Core Job-to-be-Done
 “Given my idea, skills, and constraints, show me where money and attention are actually moving right now that fits me, score the fit, and give me a plan I can still be executing in 90 days.”
 ---
-
 First-Session User Flow
-
 1. Entry
    - Landing: “Where should I build next?”
    - Three short inputs:
@@ -278,33 +274,29 @@ First-Session User Flow
    - Lightweight account
    - Plan is saved and monitored
    - Notifications only when something material changes for that plan
-     Time to first valuable output: under 90 seconds.
-
+Time to first valuable output: under 90 seconds.
 ---
-
 Minimum Scoring Dimensions (v1)
-
-| Dimension                   | What it measures                             | Weight     |
-| --------------------------- | -------------------------------------------- | ---------- |
-| Category Momentum           | 7d / 30d volume & market-cap change          | High       |
-| Liquidity Reality           | On-chain DEX volume + pool depth proxies     | High       |
-| Durability                  | Consistency of the flow                      | High       |
-| Skill Fit                   | Overlap between user stack and dominant tech | Medium     |
-| Narrative Heat vs Substance | Trending vs actual volume/liquidity          | Medium     |
-| Crowding Risk               | Current saturation of the category           | Low–Medium |
-| Core Screens (MVP)          |
+| Dimension              | What it measures                          | Weight     |
+|------------------------|-------------------------------------------|------------|
+| Category Momentum      | 7d / 30d volume & market-cap change       | High       |
+| Liquidity Reality      | On-chain DEX volume + pool depth proxies  | High       |
+| Durability             | Consistency of the flow                   | High       |
+| Skill Fit              | Overlap between user stack and dominant tech | Medium  |
+| Narrative Heat vs Substance | Trending vs actual volume/liquidity   | Medium     |
+| Crowding Risk          | Current saturation of the category        | Low–Medium |
+Core Screens (MVP)
 1. Radar — Ranked opportunities with scores
 2. Plan — Timeline with progress tracking
 3. Changes — What moved since last visit + recommended updates
 4. Profile— Saved ideas, skills, past plans
-   Form Factor
-   Clean web app only (desktop-first, mobile-responsive).
-   Explicitly out of scope for v1
-
+Form Factor
+Clean web app only (desktop-first, mobile-responsive).
+Explicitly out of scope for v1
 - Full on-chain analytics
 - Protocol revenue deep-dives
 - Social sentiment
 - Job board / career matching
 - Generic AI chatbot without the scoring + timeline backbone
 - Telegram bot or messaging surfaces
-  Flux = live market reality → scored recommendation → persistent plan that updates.
+Flux = live market reality → scored recommendation → persistent plan that updates.

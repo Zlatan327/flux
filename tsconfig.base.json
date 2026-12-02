@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "ES2024",
+    "lib": ["ES2024"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "customConditions": ["flux-source"],
+    "paths": {
+      "@flux/core": ["./packages/core/src/index.ts"],
+      "@flux/coingecko": ["./packages/coingecko/src/index.ts"],
+      "@flux/db": ["./packages/db/src/index.ts"],
+      "@flux/ingest": ["./packages/ingest/src/index.ts"]
+    }
+  }
+}
