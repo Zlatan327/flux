@@ -50,3 +50,10 @@
 - **Context:** Flux is built for _"Long Tail: A CoinGecko API Hackathon on Solana"_, while intending to support multiple ecosystems long-term.
 - **Decision:** Scope hackathon probes and tracked categories/pools **Solana-first** (starting in slice 1.2, probe the `solana` network and Solana-related CoinGecko categories). Key all network-scoped schemas and tables by `network` so additional chains can be added later without schema migrations.
 - **Consequences:** Slice 1.2 fixtures, slice 1.4 schemas, and slice 1.5 opportunity seeds center on Solana while preserving multi-chain extensibility.
+
+## ADR-007: Consistent Throw Convention with Typed `FluxError` Hierarchy
+
+- **Status:** Accepted (Slice 1.1)
+- **Context:** `docs/BUILD_PLAN.md` slice 1.1 asks to choose either a `Result<T, E>` wrapper or consistent throw conventions and document the choice. Downstream slices explicitly specify throwing (`SchemaDriftError` in slice 1.3, `NotImplementedError` in `AGENTS.md`).
+- **Decision:** Standardize on throwing typed subclasses of `FluxError` (`ConfigError`, `ExternalApiError`, `SchemaDriftError`, `RateLimitError`, `NotImplementedError`) across all packages rather than wrapping return values in `Result<T, E>`. Boundary parsers validate once via Zod and throw `ConfigError` or `SchemaDriftError` immediately on failure; route handlers translate `FluxError` subclasses at the HTTP edge.
+- **Consequences:** Internal functions work purely with validated domain types without unwrapping boilerplate, while error handling remains exhaustive via `instanceof` checks and structured `code` / `retryable` properties.

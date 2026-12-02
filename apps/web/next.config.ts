@@ -21,7 +21,15 @@ function resolveGitCommit(): string {
 }
 
 const nextConfig: NextConfig = {
-  transpilePackages: ["@flux/core"],
+  serverExternalPackages: ["pino"],
+  turbopack: {
+    resolveAlias: {
+      "@flux/core": "../../packages/core/dist/index.js",
+      "@flux/coingecko": "../../packages/coingecko/dist/index.js",
+      "@flux/db": "../../packages/db/dist/index.js",
+      "@flux/ingest": "../../packages/ingest/dist/index.js",
+    },
+  },
   env: {
     APP_VERSION: pkg.version,
     APP_COMMIT: resolveGitCommit(),

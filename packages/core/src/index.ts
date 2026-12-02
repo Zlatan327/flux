@@ -13,3 +13,34 @@ export function createHealthPayload(version: string, commit: string): HealthPayl
     commit,
   };
 }
+
+export {
+  COINGECKO_BASE_URLS,
+  type CoinGeckoPlan,
+  type EnvConfig,
+  type IngestInterval,
+  LOG_LEVELS,
+  type LogLevel,
+  parseEnv,
+  type RawEnvInput,
+  validateServerStartupEnv,
+} from "./env.js";
+export {
+  ConfigError,
+  type ConfigIssue,
+  ExternalApiError,
+  type ExternalApiErrorOptions,
+  FluxError,
+  type FluxErrorCode,
+  NotImplementedError,
+  RateLimitError,
+  type RateLimitErrorOptions,
+  SchemaDriftError,
+  type SchemaDriftErrorOptions,
+} from "./errors.js";
+export {
+  type CreateLoggerOptions,
+  createLogger,
+  type FluxLogger,
+  redactText,
+} from "./logger.js";
